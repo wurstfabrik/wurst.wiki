@@ -21,6 +21,15 @@
 
 # Status
 
+* issue type (FK) (maybe? or should they be shared?)
 * slug (unique)
 * name
-* category (closed, open, ...)
+* category (initial, closed, open, ...)
+
+# Transition
+
+* issue type (FK)
+* name
+* verb(s)
+* from statuses (M2M)
+* to status (FK)
