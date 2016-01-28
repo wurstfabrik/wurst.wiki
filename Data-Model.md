@@ -7,10 +7,17 @@
 # Issue
 
 * key (index)
+* type (FK)
 * title
 * status (FK)
 * the usual date stuff
 * creator (user FK)
+
+# Issue Type
+
+* slug (unique)
+* name
+* color/icon?
 
 # Status
 
