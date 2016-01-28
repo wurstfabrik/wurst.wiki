@@ -26,5 +26,8 @@
     Opening your default browser... [ticket=https://wurst.desucon.fi/projects/wurst/stories/1]
     $ wurst start
     Updated [ticket=https://wurst.desucon.fi/projects/wurst/stories/1]
+    $ wurst start
+    WARNING: Status is already "In progress".
+    No changes [ticket=https://wurst.desucon.fi/projects/wurst/stories/1]
     $ wurst resolve "Implemented in HEAD kthxbai"
     Updated [ticket=https://wurst.desucon.fi/projects/wurst/stories/1]
