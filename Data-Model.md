@@ -11,7 +11,10 @@
 * title
 * description (Markdown)
 * status (FK)
-* the usual date stuff
+* creation datetime
+* last modification datetime
+* start date (optional, for "on hold" tickets)
+* due date (optional)
 * creator (user FK, null)
 * assignee (user FK, null)
 * priority (plain integer)
