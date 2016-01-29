@@ -20,7 +20,16 @@
 * priority (plain integer)
 * parent (Issue FK, null, strictly single-level parentage hierarchy)
 
-# Issue Type
+# IssueLink
+
+* from issue (FK)
+* to issue (FK)
+* type (IssueLinkType FK)
+* creation datetime
+* creator (user FK, null)
+
+
+# IssueType
 
 * slug (unique)
 * name
@@ -37,7 +46,15 @@
 
 * issue type (FK)
 * name
-* verb(s)
+* verb(s) (for the CLI; "resolve")
 * from statuses (M2M)
 * to status (FK)
 * initial (bool; this transition decides the initial status of an issue)
+
+# LinkType
+
+* slug
+* name
+* verb(s) (for the CLI, "block")
+* forward_name ("improves", "blocks")
+* reverse_name ("improved by", "blocked by")
