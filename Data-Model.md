@@ -6,7 +6,7 @@
 
 # Issue
 
-* key (index)
+* key (string, indexed. JIRA-style, i.e. "FOO-3" if project prefix is "FOO-")
 * type (FK)
 * title
 * description (Markdown)
@@ -19,6 +19,7 @@
 * assignee (user FK, null)
 * priority (plain integer)
 * parent (Issue FK, null, strictly single-level parentage hierarchy)
+* tags (django-taggit?)
 
 # IssueLink
 
