@@ -17,7 +17,7 @@
 * due date (optional)
 * creator (user FK, null)
 * assignee (user FK, null)
-* priority (plain integer)
+* priority (FK)
 * parent (Issue FK, null, strictly single-level parentage hierarchy)
 * tags (django-taggit?)
 
@@ -34,6 +34,7 @@
 
 * slug (unique)
 * name
+* noun(s) (for the CLI)
 * color/icon?
 
 # Status
@@ -59,3 +60,10 @@
 * verb(s) (for the CLI, "block")
 * forward_name ("improves", "blocks")
 * reverse_name ("improved by", "blocked by")
+
+# Priority
+
+* slug
+* name
+* noun(s) (for the CLI)
+* value (lower = lower)
