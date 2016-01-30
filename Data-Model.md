@@ -18,7 +18,7 @@
 * creator (user FK, null)
 * assignee (user FK, null)
 * priority (FK)
-* parent (Issue FK, null, strictly single-level parentage hierarchy)
+* FUTURE: parent (Issue FK, null, strictly single-level parentage hierarchy)
 * tags (django-taggit?)
 
 # IssueLink
